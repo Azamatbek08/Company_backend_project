@@ -16,6 +16,7 @@ class Blog(models.Model):  # Blog yangiliklar
     content = models.TextField()
     image = models.ImageField(upload_to='blogs/', blank=True, null=True)
     published_at = models.DateTimeField(auto_now_add=True)
+    
 
     def __str__(self):
         return self.title
